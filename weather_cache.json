@@ -1,0 +1,61 @@
+{
+    "time": "2026-08-23T22:00:17.637412",
+    "city": "los angeles",
+    "weather": {
+        "location": {
+            "name": "Los Angeles",
+            "region": "California",
+            "country": "United States of America",
+            "lat": 34.0522,
+            "lon": -118.2428,
+            "tz_id": "America/Los_Angeles",
+            "localtime_epoch": 1787511617,
+            "localtime": "2026-08-23 12:00"
+        },
+        "current": {
+            "last_updated_epoch": 1787510700,
+            "last_updated": "2026-08-23 11:45",
+            "temp_c": 36.5,
+            "temp_f": 97.7,
+            "is_day": 1,
+            "condition": {
+                "text": "Sunny",
+                "icon": "//cdn.weatherapi.com/weather/64x64/day/113.png",
+                "code": 1000
+            },
+            "wind_mph": 5.4,
+            "wind_kph": 8.6,
+            "wind_degree": 227,
+            "wind_dir": "SW",
+            "pressure_mb": 1012.0,
+            "pressure_in": 29.89,
+            "precip_mm": 0.0,
+            "precip_in": 0.0,
+            "humidity": 34,
+            "cloud": 0,
+            "feelslike_c": 37.7,
+            "feelslike_f": 99.9,
+            "windchill_c": 36.5,
+            "windchill_f": 97.7,
+            "heatindex_c": 39.0,
+            "heatindex_f": 102.1,
+            "dewpoint_c": 18.2,
+            "dewpoint_f": 64.8,
+            "vis_km": 10.0,
+            "vis_miles": 6.0,
+            "uv": 7.4,
+            "gust_mph": 16.6,
+            "gust_kph": 26.6,
+            "will_it_rain": 0,
+            "chance_of_rain": 1,
+            "will_it_snow": 0,
+            "chance_of_snow": 0,
+            "wetbulb_c": 23.8,
+            "wetbulb_f": 74.8,
+            "short_rad": 323.73,
+            "diff_rad": 43.41,
+            "dni": 0.0,
+            "gti": 0.0
+        }
+    }
+}
