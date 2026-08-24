@@ -79,6 +79,29 @@ def show_weather(weather_data):
     print(f"Temperature: {temperature}°C")
     print(f"Humidity: {humidity}%")
 
+def get_weather_image(condition):
+    pexels_api_key = os.getenv("PEXELS_API_KEY")
+
+    url = "https://api.pexels.com/v1/search"
+
+    headers = {
+        "Authorization": pexels_api_key}
+
+    params = {
+        "query": condition,
+        "per_page": 1}
+
+    response = requests.get(url, headers=headers, params=params)
+
+    print(response.status_code)
+
+    return response.json()
+
+def download_image(image_url):
+    response = requests.get(image_url)
+
+    with open("weather_image.jpg", "wb") as file:
+        file.write(response.content)
 
 def main():
     load_dotenv()
@@ -90,5 +113,14 @@ def main():
 
     show_weather(weather_data)
 
+    condition = weather_data["current"]["condition"]["text"]
 
+    search_query = f"{condition} weather land scape"
+
+    image_data = get_weather_image(search_query)
+
+    image_url = image_data["photos"][0]["src"]["large"]
+    download_image(image_url)
+
+    print(image_url)
 main()
